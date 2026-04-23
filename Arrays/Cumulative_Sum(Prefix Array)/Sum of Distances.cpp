@@ -24,8 +24,8 @@ public:
 
         //Left to Right
         for(int i = 0; i < n; i++) {
-            ll freq = indexCount[nums[i]];
-            ll sum  = indexSum[nums[i]];
+            ll sum = indexCount[nums[i]];
+            ll freq = indexSum[nums[i]];
 
             arr[i] += freq*i - sum;
 
@@ -38,8 +38,8 @@ public:
 
         //Right to Left
         for(int i = n-1; i >= 0; i--) {
-            ll freq = indexCount[nums[i]];
-            ll sum  = indexSum[nums[i]];
+            ll sum = indexCount[nums[i]];
+            ll freq  = indexSum[nums[i]];
 
             arr[i] += sum - freq*i;
 
@@ -68,8 +68,8 @@ class Solution {
 
         // Left to Right
         for (int i = 0; i < n; i++) {
-            long freq = indexCount.getOrDefault(nums[i], 0L);
-            long sum  = indexSum.getOrDefault(nums[i], 0L);
+            long sum = indexCount.getOrDefault(nums[i], 0L);
+            long freq  = indexSum.getOrDefault(nums[i], 0L);
 
             arr[i] += freq * i - sum;
 
@@ -82,8 +82,8 @@ class Solution {
 
         // Right to Left
         for (int i = n - 1; i >= 0; i--) {
-            long freq = indexCount.getOrDefault(nums[i], 0L);
-            long sum  = indexSum.getOrDefault(nums[i], 0L);
+            long sum = indexCount.getOrDefault(nums[i], 0L);
+            long freq  = indexSum.getOrDefault(nums[i], 0L);
 
             arr[i] += sum - freq * i;
 
